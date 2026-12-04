@@ -1,0 +1,8 @@
+{
+  "name": "PageVault",
+  "description": "Desktop utility to discover all videos from a Facebook page link and download them sequentially to your computer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
